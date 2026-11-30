@@ -2,17 +2,17 @@
   "openhop_core": {
     "url": "https://github.com/kesh33w/openhop_core.git",
     "commit": "18c96e04e5389981a6923c13ea5d268085bfa16f",
-    "tag": "hydrahop-v1.10.1"
+    "tag": "hydrahop-v1.10.2"
   },
   "openhop_repeater": {
     "url": "https://github.com/kesh33w/openhop_repeater.git",
-    "commit": "a486d5ab76593af28a8e803bb07a99d31a05c531",
-    "tag": "hydrahop-v1.10.1"
+    "commit": "bb429455e5b9bdf5bba68ccfad2d4eb3214e9b9a",
+    "tag": "hydrahop-v1.10.2"
   },
   "openhop_ui": {
     "url": "https://github.com/kesh33w/openHop_RepeaterUI.git",
     "commit": "96177d5869ae775a139045073cf40c609a3edc70",
-    "tag": "hydrahop-v1.10.1"
+    "tag": "hydrahop-v1.10.2"
   },
   "openhop_modem": {
     "url": "https://github.com/kesh33w/openhop_modem.git",
