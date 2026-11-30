@@ -4,6 +4,17 @@ Changes to this hub: the Internet Link sidecar, enrollment, component pins and d
 
 ## [Unreleased]
 
+## [1.10.1] - 2026-11-30
+
+### Fixed
+
+- **Status requests no longer fail after about a day of uptime** (repeater). The reply's 16-bit duplicate counters overflowed: a bridge counts every copy a sibling radio hears as a duplicate, so `n_flood_dups` passed 65535 about 30 hours after a restart and every status request then failed without a reply. Counters now wrap like MeshCore firmware's. A failing request handler is now logged at ERROR with a traceback (core).
+- **Traffic between a co-hosted companion and this node stays off the air** (repeater). Logins, requests and replies addressed by full key to the repeater, a room server or a local companion are delivered locally instead of being transmitted as well (about 1.7 s of airtime per status poll from meshwatch's virtual companion).
+
+### Changed
+
+- **Pins** move to `hydrahop-v1.10.1`: core `18c96e0`, repeater `a486d5a`. The web UI (`96177d5`) is unchanged and also tagged `hydrahop-v1.10.1`.
+
 ## [1.10.0] - 2026-11-26
 
 ### Added
