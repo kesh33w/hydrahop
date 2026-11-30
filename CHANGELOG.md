@@ -4,6 +4,17 @@ Changes to this hub: the Internet Link sidecar, enrollment, component pins and d
 
 ## [Unreleased]
 
+## [1.10.2] - 2026-11-30
+
+### Fixed
+
+- **Adding a companion can no longer stop the next start** (repeater). The identity API saved a companion or room server whose one-byte key prefix clashed with another of the same class, reported "restart required", and the next restart refused the whole config. It now runs the startup identity check before saving and refuses the change; a key it generated itself is replaced with one whose prefix is free.
+
+### Changed
+
+- **Pins** move to `hydrahop-v1.10.2`: repeater `bb42945`. Core (`18c96e0`) and web UI (`96177d5`) are unchanged and also tagged `hydrahop-v1.10.2`.
+- **Upgrade guide** adds an identity check before the restart.
+
 ## [1.10.1] - 2026-11-30
 
 ### Fixed
